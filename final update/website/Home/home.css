@@ -1,0 +1,12 @@
+.hero {
+  background: var(--navy);
+  color: var(--cream);
+  border-radius: 16px;
+  padding: 50px 35px;
+  margin-top: 25px;
+}
+.hero h1 { color: white; margin-top: 0; }
+.hero p { max-width: 520px; margin-bottom: 25px; }
+
+.why { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.why h3 { margin-top: 0; }
