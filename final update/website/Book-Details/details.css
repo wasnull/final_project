@@ -1,7 +1,0 @@
-.details { display: flex; gap: 35px; align-items: flex-start; flex-wrap: wrap; }
-.details img { width: 260px; max-width: 100%; border-radius: 6px; background: white; }
-.info { flex: 1; min-width: 250px; }
-.info h1 { margin-top: 0; }
-.info .price { font-size: 26px; }
-.ok { color: #2e7d4f; font-weight: bold; }
-.out { color: #b3402f; font-weight: bold; }

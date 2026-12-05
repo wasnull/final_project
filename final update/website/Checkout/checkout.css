@@ -1,9 +1,0 @@
-.layout { display: grid; grid-template-columns: 1fr 320px; gap: 20px; align-items: start; }
-.layout h3 { margin-top: 0; }
-.layout label input[type="radio"] { width: auto; margin: 0 6px 10px 0; }
-.layout label { display: block; font-weight: normal; }
-.layout .row-sum { display: flex; justify-content: space-between; margin: 8px 0; }
-
-@media (max-width: 800px) {
-  .layout { grid-template-columns: 1fr; }
-}
