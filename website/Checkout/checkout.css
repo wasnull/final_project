@@ -1,0 +1,3 @@
+.layout { display: grid; grid-template-columns: 1fr 320px; gap: 20px; align-items: start; }
+.layout h3 { margin-top: 0; }
+.layout .row-sum { display: flex; justify-content: space-between; margin: 8px 0; }

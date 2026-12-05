@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard | Pages</title>
+  <link rel="stylesheet" href="../common/shared.css">
+  <!-- <link rel="stylesheet" href="admin.css"> -->
+</head>
+<body>
+  <div id="header"></div>
+
+  <main>
+    <h1>Admin Dashboard</h1>
+
+    <h2 id="formTitle">Add New Book</h2>
+    <form class="box" id="bookForm" onsubmit="saveBook(event)">
+      <label for="bookTitle">Title</label>
+      <input id="bookTitle" required>
+      <label for="bookAuthor">Author</label>
+      <input id="bookAuthor" required>
+      <label for="bookCategory">Category</label>
+      <select id="bookCategory">
+        <option>Fiction</option>
+        <option>Science</option>
+        <option>Self-Help</option>
+        <option>History</option>
+      </select>
+      <label for="bookPrice">Price (EGP)</label>
+      <input id="bookPrice" type="number" min="0" required>
+      <label for="bookStock">Stock quantity</label>
+      <input id="bookStock" type="number" min="0" required>
+      <label for="bookYear">Publication year</label>
+      <input id="bookYear" type="number" required>
+      <label for="bookDescription">Description</label>
+      <textarea id="bookDescription" rows="3"></textarea>
+      <button class="btn">Save Book</button>
+      <button class="btn gray" type="button" onclick="clearForm()">Cancel</button>
+    </form>
+
+    <h2>Books and Stock</h2>
+    <div class="table-scroll"><table id="booksTable"></table></div>
+
+    <h2>All Orders</h2>
+    <div class="table-scroll"><table id="ordersTable"></table></div>
+  </main>
+
+  <div id="footer"></div>
+  <script src="../common/shared.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

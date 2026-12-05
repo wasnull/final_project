@@ -1,0 +1,9 @@
+.head {
+  background: var(--navy);
+  color: var(--cream);
+  border-radius: 16px;
+  padding: 50px 35px;
+  margin-top: 25px;
+}
+.head h1 { color: white; margin-top: 0; }
+.head p { max-width: 520px; margin-bottom: 25px; }
